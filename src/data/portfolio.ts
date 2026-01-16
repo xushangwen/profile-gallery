@@ -1,0 +1,65 @@
+import { Project } from "@/types";
+
+export const portfolioData: Project[] = [
+  {
+    id: "portrait",
+    title: "Portrait",
+    cover: "/portfolio/01-Portrait/a-c-d6Xv1CFolX0-unsplash.jpg",
+    photos: [
+      { id: "p1", src: "/portfolio/01-Portrait/a-c-d6Xv1CFolX0-unsplash.jpg", alt: "Portrait 1" },
+      { id: "p2", src: "/portfolio/01-Portrait/a-chosen-soul-JqT7GU3IY-U-unsplash.jpg", alt: "Portrait 2" },
+      { id: "p3", src: "/portfolio/01-Portrait/chris-weiher-jgvEtA9yhDI-unsplash.jpg", alt: "Portrait 3" },
+      { id: "p4", src: "/portfolio/01-Portrait/erik-mclean-Jmijt8WYTF8-unsplash.jpg", alt: "Portrait 4" },
+      { id: "p5", src: "/portfolio/01-Portrait/iuliu-illes-2sXZtQeLJ-g-unsplash.jpg", alt: "Portrait 5" },
+      { id: "p6", src: "/portfolio/01-Portrait/paul-yong-UkeFtxuGSxs-unsplash.jpg", alt: "Portrait 6" },
+      { id: "p7", src: "/portfolio/01-Portrait/robert-clark-XKaHnkxBc1w-unsplash.jpg", alt: "Portrait 7" },
+      { id: "p8", src: "/portfolio/01-Portrait/sofia-lasheva-OKMDLySi5uw-unsplash.jpg", alt: "Portrait 8" },
+      { id: "p9", src: "/portfolio/01-Portrait/steve-gribble-XFcuCaNgjOE-unsplash.jpg", alt: "Portrait 9" },
+    ],
+  },
+  {
+    id: "landscape",
+    title: "Landscape",
+    cover: "/portfolio/02-landscape/daniil-silantev-VqAd3Lr3Pfc-unsplash.jpg",
+    photos: [
+      { id: "l1", src: "/portfolio/02-landscape/alex-mesmer-6h6O17NjZ_I-unsplash.jpg", alt: "Landscape 1" },
+      { id: "l2", src: "/portfolio/02-landscape/ali-kazal-Vn7nOtD9DmQ-unsplash.jpg", alt: "Landscape 2" },
+      { id: "l3", src: "/portfolio/02-landscape/andrew-petrischev-RXE2hYWIkGQ-unsplash.jpg", alt: "Landscape 3" },
+      { id: "l4", src: "/portfolio/02-landscape/andrey-k-OeNDyMah6rA-unsplash.jpg", alt: "Landscape 4" },
+      { id: "l5", src: "/portfolio/02-landscape/daniil-silantev-VqAd3Lr3Pfc-unsplash.jpg", alt: "Landscape 5" },
+      { id: "l6", src: "/portfolio/02-landscape/georgi-kalaydzhiev-fVmneYIIcc0-unsplash.jpg", alt: "Landscape 6" },
+      { id: "l7", src: "/portfolio/02-landscape/leire-cavia-cRbJm-DGQ68-unsplash.jpg", alt: "Landscape 7" },
+      { id: "l8", src: "/portfolio/02-landscape/mitul-grover-GUmFDhcDp64-unsplash.jpg", alt: "Landscape 8" },
+      { id: "l9", src: "/portfolio/02-landscape/tanya-barrow-t8WYKQLVvIg-unsplash.jpg", alt: "Landscape 9" },
+    ],
+  },
+  {
+    id: "stillness",
+    title: "Stillness",
+    cover: "/portfolio/03-Stillness/milad-fakurian-iFHGJUgFymw-unsplash.jpg",
+    photos: [
+      { id: "s1", src: "/portfolio/03-Stillness/allison-saeng-tJLg-nSwWEw-unsplash.jpg", alt: "Stillness 1" },
+      { id: "s2", src: "/portfolio/03-Stillness/allison-saeng-weosC0AhQX8-unsplash.jpg", alt: "Stillness 2" },
+      { id: "s3", src: "/portfolio/03-Stillness/annie-spratt-80uYEqmNRo0-unsplash.jpg", alt: "Stillness 3" },
+      { id: "s4", src: "/portfolio/03-Stillness/hassaan-here-Vj1pkbDfbWg-unsplash.jpg", alt: "Stillness 4" },
+      { id: "s5", src: "/portfolio/03-Stillness/jay-lee-VlgYkk-CgwM-unsplash.jpg", alt: "Stillness 5" },
+      { id: "s6", src: "/portfolio/03-Stillness/milad-fakurian-iFHGJUgFymw-unsplash.jpg", alt: "Stillness 6" },
+      { id: "s7", src: "/portfolio/03-Stillness/pawel-czerwinski--mdcNIGR_kc-unsplash.jpg", alt: "Stillness 7" },
+      { id: "s8", src: "/portfolio/03-Stillness/resource-database-ge1h-5EaqHQ-unsplash.jpg", alt: "Stillness 8" },
+      { id: "s9", src: "/portfolio/03-Stillness/ronan-furuta-BlW1vyv8jR0-unsplash.jpg", alt: "Stillness 9" },
+    ],
+  },
+  {
+    id: "lab",
+    title: "Lab",
+    cover: "/portfolio/04-lab/blake-weyland-QUkqGzHGE1M-unsplash.jpg",
+    photos: [
+      { id: "lab1", src: "/portfolio/04-lab/benjamin-cheng-zrF9DkbjmyU-unsplash.jpg", alt: "Lab 1" },
+      { id: "lab2", src: "/portfolio/04-lab/blake-weyland-QUkqGzHGE1M-unsplash.jpg", alt: "Lab 2" },
+      { id: "lab3", src: "/portfolio/04-lab/gabrielle-maurer-m09DtLsy8VY-unsplash.jpg", alt: "Lab 3" },
+      { id: "lab4", src: "/portfolio/04-lab/giulia-squillace-dkIu6PeIKfU-unsplash.jpg", alt: "Lab 4" },
+      { id: "lab5", src: "/portfolio/04-lab/royce-fonseca-48bRZya67Po-unsplash.jpg", alt: "Lab 5" },
+      { id: "lab6", src: "/portfolio/04-lab/sebastian-schuster--XGCaZsdROg-unsplash.jpg", alt: "Lab 6" },
+    ],
+  },
+];
